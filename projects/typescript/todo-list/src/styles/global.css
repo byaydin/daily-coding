@@ -1,0 +1,69 @@
+/* Fonts */
+
+@font-face {
+  font-family: 'DMSans';
+  src: url('../assets/fonts/DMSans-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DMSans';
+  src: url('../assets/fonts/DMSans-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DMSans';
+  src: url('../assets/fonts/DMSans-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'DMSans';
+  src: url('../assets/fonts/DMSans-Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-display: swap;
+}
+
+/* Base */
+
+body {
+  font-family: 'DMSans', system-ui, sans-serif;
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+main {
+  min-height: calc(100vh - 130px);
+}
+
+.container {
+  width: min(100% - 2 * var(--container-padding), var(--container-width));
+  margin-inline: auto;
+}
+
+/* Body scrollbar */
+
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 3px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 3px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body {
+    scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
+  }
+}

@@ -1,0 +1,91 @@
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+  padding: var(--spacing-4);
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.task:hover {
+  border-color: var(--color-primary);
+}
+
+.taskContent {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.taskContent .status {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.taskContent .checkbox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.taskContent .status:checked + .checkbox {
+  background-color: var(--color-success);
+}
+
+.taskContent .status:checked + .checkbox::after {
+  content: '✓';
+  color: white;
+  font-size: var(--font-size-xs);
+  font-weight: bold;
+}
+
+.taskContent .status:checked + .title {
+  text-decoration: line-through;
+}
+
+.taskContent .title {
+  cursor: pointer;
+  user-select: none;
+  color: var(--color-text);
+  transition: color 0.2s ease;
+}
+
+.task.completed .title {
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+
+.taskActions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  flex-shrink: 0;
+}
+
+@media (max-width: 500px) {
+  .task {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .taskActions {
+    width: 100%;
+  }
+
+  .delete,
+  .edit {
+    flex-grow: 1;
+  }
+}
