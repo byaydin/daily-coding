@@ -1,0 +1,94 @@
+.stop-watch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  width: 420px;
+  padding: 45px 30px;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: 20px;
+  box-shadow: 0 15px 40px var(--color-shadow);
+}
+
+/* Time display */
+.times-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.time-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 18px 10px;
+  background: var(--color-display-bg);
+  border: 1px solid var(--color-display-border);
+  border-radius: 12px;
+  color: var(--color-accent);
+  font-family: 'Courier New', monospace;
+  font-size: 38px;
+  font-weight: bold;
+  text-shadow: 0 0 12px var(--color-accent-glow);
+  box-shadow: inset 0 0 15px var(--color-inner-shadow);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+.controls button {
+  flex: 1;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.controls button:first-child {
+  background: var(--color-accent-hover);
+  color: var(--color-accent-text);
+}
+
+.controls button:last-child {
+  background: var(--color-display-border);
+  color: var(--color-text-primary);
+}
+
+.controls button:hover {
+  transform: translateY(-3px);
+  filter: brightness(1.15);
+}
+
+.controls button:active {
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .stop-watch {
+    width: 90%;
+    padding: 30px 15px;
+  }
+
+  .times-container {
+    gap: 7px;
+  }
+
+  .time-box {
+    min-width: 65px;
+    padding: 15px 5px;
+    font-size: 28px;
+  }
+}

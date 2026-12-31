@@ -1,0 +1,99 @@
+:root {
+  /* Backgrounds */
+  --color-page-bg: hsl(0, 12%, 8%);
+  --color-card-bg: hsl(0, 10%, 13%);
+  --color-display-bg: hsl(0, 12%, 9%);
+
+  /* Borders */
+  --color-card-border: hsl(0, 10%, 23%);
+  --color-display-border: hsl(0, 10%, 25%);
+
+  /* Accent */
+  --color-accent: hsl(4, 85%, 70%);
+  --color-accent-hover: hsl(4, 80%, 62%);
+  --color-accent-text: hsl(0, 15%, 10%);
+  --color-accent-glow: hsla(4, 85%, 70%, 0.4);
+
+  /* Text */
+  --color-text-primary: hsl(0, 0%, 96%);
+
+  /* Effects */
+  --color-shadow: hsla(0, 0%, 0%, 0.4);
+  --color-inner-shadow: hsla(0, 0%, 0%, 0.55);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--color-page-bg);
+  padding: 1rem;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+
+#root {
+  isolation: isolate;
+}
+
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  cursor: pointer;
+}
