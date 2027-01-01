@@ -5,6 +5,7 @@ import UseEffect from '@experiments/useEffect/App';
 import UseRef from '@experiments/useRef/App';
 import ImpureComponents from '@experiments/impure-components/App';
 import UseState from '@experiments/useState/App';
+import UseContext from '@experiments/useContext/App';
 
 import './main.css';
 
@@ -13,6 +14,7 @@ createRoot(document.getElementById('root')!).render(
     {/* <UseEffect /> */}
     {/* <UseRef /> */}
     {/* <ImpureComponents /> */}
-    <UseState />
+    {/* <UseState /> */}
+    <UseContext />
   </StrictMode>,
 );
