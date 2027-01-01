@@ -1,25 +1,22 @@
-import { useRef } from 'react';
+import { useState, useRef } from 'react';
 
 function App() {
-  console.log('App rendered');
+  const [, forceRender] = useState(0);
+  const countRef = useRef(0);
 
-  const inputRef = useRef<HTMLInputElement | null>(null);
-  const spanRef = useRef<HTMLSpanElement | null>(null);
+  countRef.current++;
 
-  function handleSubmit() {
-    if (!inputRef.current || !spanRef.current) return;
-
-    spanRef.current.textContent = `Hello, ${inputRef.current.value}`;
-  }
+  console.log(countRef);
 
   return (
     <>
-      <label>
-        Name:&nbsp;
-        <input type='text' ref={inputRef}></input>
-      </label>
-      <button onClick={handleSubmit}>Submit</button>
-      <span ref={spanRef}></span>
+      <button
+        onClick={() => {
+          forceRender((prev) => prev + 1);
+        }}
+      >
+        Rerender Component: {countRef.current}
+      </button>
     </>
   );
 }
